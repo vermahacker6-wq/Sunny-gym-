@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.sunnygym.app",
+        "sha256_cert_fingerprints": ["0F:3D:29:2F:51:89:67:02:E0:38:59:97:44:D8:88:CB:CF:6E:F7:18:1D:A5:E6:30:8F:9E:BB:F3:7B:6A:81:28"]
+      }
+    }]
